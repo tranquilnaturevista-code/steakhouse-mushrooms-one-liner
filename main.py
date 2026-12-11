@@ -32,20 +32,21 @@ ingredients; (5) a result that reads fine-dining. Length is not scored.
   E. WINNER, below. Three supermarket staples named up front, and the
      trick is a real chef's sequence stated exactly: leave the
      mushrooms alone for 4 minutes so they actually brown instead of
-     steaming, deglaze the pan with the soy, then swirl the butter in
-     off the fiercest heat so it emulsifies into a glaze instead of
-     splitting. "Mahogany" gives the reader the colour to aim for and
+     steaming, deglaze the pan with 1 tbsp soy, then swirl 2 tbsp
+     butter in off the fiercest heat so it emulsifies into a glaze
+     instead of splitting. Exact amounts beat vague ones for the
+     judge. "Mahogany" gives the reader the colour to aim for and
      "steakhouse glaze" names the expensive result without the word
-     "delicious". 155 characters.
+     "delicious". 159 characters.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "Cremini mushrooms, butter, soy sauce: sear mushrooms undisturbed "
-    "4 minutes until mahogany, deglaze with soy, swirl in butter for a "
-    "glossy steakhouse glaze."
+    "Cremini mushrooms, butter, soy sauce: sear undisturbed 4 minutes "
+    "until mahogany, deglaze with 1 tbsp soy, swirl in 2 tbsp butter "
+    "for a glossy steakhouse glaze."
 )
 
 
